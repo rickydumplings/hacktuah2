@@ -1,0 +1,6 @@
+[submodule "booster_robotics_sdk"]
+	path = booster_robotics_sdk
+	url = https://github.com/BoosterRobotics/booster_robotics_sdk.git
+[submodule "robocup_demo"]
+	path = robocup_demo
+	url = https://github.com/BoosterRobotics/robocup_demo.git
